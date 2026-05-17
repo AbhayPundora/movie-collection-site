@@ -35,11 +35,13 @@ FLASK_SECRET_KEY=any_random_secret_string
 
 > Get a free TMDB API key at https://www.themoviedb.org/settings/api
 
-> First uncomment this:
+### First uncomment this:
+```
   with app.app_context():
      db.drop_all()
      db.create_all()
 and after first run comment this out again.
+```
 
 ### 5. Run the app
 ```bash
