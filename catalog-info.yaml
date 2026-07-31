@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: movie-collection-site
+  annotations:
+    github.com/project-slug: AbhayPundora/movie-collection-site
+spec:
+  type: other
+  lifecycle: unknown
+  owner: AbhayPundora
